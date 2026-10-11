@@ -58,4 +58,3 @@ Low-Level Systems | Kernel Architecture | Reverse Engineering
 <sub>social life can disfigure you - pathetic240px</sub>
 
 </div>
-```
