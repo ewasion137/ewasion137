@@ -1,18 +1,9 @@
 <div align="center">
 
 <pre>
-                                    ||                        ____ ____  
-  ....  ... ... ...  ....    ....  ...    ...   .. ...    /|  ` // `  || 
-.|...||  ||  ||  |  '' .||  ||. '   ||  .|  '|.  ||  ||  /||   //     /, 
-||        ||| |||   .|' ||  . '|..  ||  ||   ||  ||  ||   ||   \\    //  
- '|...'    |   |    '|..'|' |'..|' .||.  '|..|' .||. ||.  ||    ))  ((   
-                                                          ||   //   ||   
-                                                         ,/-' /'    |' 
+<img width="720" height="240" alt="profile" src="https://github.com/user-attachments/assets/caa0b540-2a05-4c25-ae96-8255acebe36d" /><div align="center">
 </pre>
 
-```text
-Low-Level Systems | Kernel Architecture | Reverse Engineering
-```
 
 <br/>
 
@@ -23,19 +14,6 @@ Low-Level Systems | Kernel Architecture | Reverse Engineering
   <a href="https://github.com/Equinox-Collective" target="_blank">
     <img src="https://img.shields.io/badge/ORGANIZATION-EQUINOX_COLLECTIVE-0D1117?style=for-the-badge&logo=github&logoColor=white&borderColor=30363D" alt="Equinox Collective" />
   </a>
-</p>
-
-<br/>
-
-<h3>SYSTEMS & RUNTIME</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-161B22?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/x86_ASM-000000?style=for-the-badge&logo=assemblyscript&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-161B22?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lua-000000?style=for-the-badge&logo=lua&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
 <br/>
